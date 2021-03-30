@@ -1,1 +1,0 @@
-This section contains information regarding the repository.
