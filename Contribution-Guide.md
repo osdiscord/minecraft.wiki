@@ -13,7 +13,7 @@ $ git commit -m "A brief summary of the commit
 ```
 
 ### How to add pages
-To add a new page to the guide, create a ``file-name.md`` file inside a folder of your choice. 
+To add a new page to the guide, click the ``New Page`` button in the top right of the screen.
 
 ## Guidelines
 Because we want to keep everything as consistent and clean as possible, here are some guidelines we strongly recommend you try to follow when making a contribution.
