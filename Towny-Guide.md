@@ -38,7 +38,6 @@ Towny includes a wide variety of features to offer instant enhancements to the M
     -   Channels for general, local, town, nation, moderator, admin and custom channels
     -   Anti-spam feature
 -   Economy plugin interaction
-    -   Supports all economy plugins
     -   Charge money for plots, towns, nations
 
 -----
