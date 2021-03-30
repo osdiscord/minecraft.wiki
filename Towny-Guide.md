@@ -16,7 +16,7 @@ Towny includes a wide variety of features to offer instant enhancements to your 
     -   Players join towns and purchase plots of land.
     -   Players decide who can build, destroy, use "switches" and use items on every plot they control.
     -   Towns can join together into nations, further structuring a server into teams.
-    -   Towns grant protection from monsters, PvP, fire, explosions and griefing.
+    -   Towns grant protection from monsters, PVP, fire, explosions and griefing.
 -   Wilderness Rules (Optional)
     -   Area between towns is wilderness, with its own build permissions.
     -   Limit players' interaction with the wild to just harvest-able blocks, keeping the wild pristine.
@@ -34,17 +34,15 @@ Towny includes a wide variety of features to offer instant enhancements to your 
     -   Collect Prisoners of War, break POWs out of Jails.
     -   Highly-customizable options for what can and cannot be destroyed and built during war.
     -   Explosions can be safely used in towns and revert automatically.
--   Teleporting/Warping and Spawning (Optional)
+-   Teleporting/Warping and Spawning
     -   Players can spawn to their town upon death.
     -   Players can spawn to their town or a town that is within their nation/allied with their nation.
     -   Use of beds can be limited to personally-owned land and players can spawn there.
--   Customized modified chat. (Optional)
+-   Customized modified chat
     -   Colours, group prefixes and suffixes, nation, town, towny titles.
     -   Channels for general, local, town, nation, moderator, admin and custom channels.
     -   Anti-spam feature.
--   Shop plugin support. (Optional)
-    -   Limit shops to special Shop Plots, enhancing realism.
--   Economy plugin interaction. (Optional)
+-   Economy plugin interaction
     -   Supports all economy plugins.
     -   Charge money for plots, towns, nations.
     -   Flexible tax system.
